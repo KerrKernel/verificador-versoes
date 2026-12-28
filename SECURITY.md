@@ -19,7 +19,7 @@ A confiabilidade na identificação de versões desatualizadas e vulnerabilidade
 
 Use um dos canais privados abaixo:
 
-1. **GitHub Security Advisories (preferencial):** na aba **Security → Advisories → Report a vulnerability** do repositório `GutoD4C/verificador-versoes`.
+1. **GitHub Security Advisories (preferencial):** na aba **Security → Advisories → Report a vulnerability** do repositório `KerrKernel/verificador-versoes`.
 2. **Contato direto:** envie um e-mail para `gus95993@gmail.com` com o assunto `[SECURITY] Verificador de Versões — <resumo curto>`.
 
 ### O que incluir no relato

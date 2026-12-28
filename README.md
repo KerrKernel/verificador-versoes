@@ -135,13 +135,13 @@ python3 -m unittest -v
 
 - **Linux / macOS:**
   ```bash
-  git clone https://github.com/GutoD4C/verificador-versoes.git
+  git clone https://github.com/KerrKernel/verificador-versoes.git
   cd verificador-versoes
   ./instalar.sh
   ```
 - **Windows (PowerShell):**
   ```powershell
-  git clone https://github.com/GutoD4C/verificador-versoes.git
+  git clone https://github.com/KerrKernel/verificador-versoes.git
   cd verificador-versoes
   powershell -ExecutionPolicy Bypass -File .\instalar.ps1
   ```
